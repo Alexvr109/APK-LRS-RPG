@@ -23,7 +23,10 @@ jobs:
 
       - name: Android SDK einrichten
         uses: android-actions/setup-android@v3
-
+        
+      - name: Android SDK Lizenzen akzeptieren
+        run: yes | sdkmanager --licenses
+        
       - name: Gradle einrichten
         uses: gradle/actions/setup-gradle@v4
         with:
